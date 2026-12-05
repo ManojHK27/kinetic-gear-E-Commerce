@@ -16,3 +16,7 @@ An interactive, full-featured **Mini E-Commerce Web Application** built with pur
 ## How to Run
 1. Open the `aether-forge-store` folder in **VS Code**.
 2. Right-click `index.html` and select **Open with Live Server** (or open `index.html` directly in any browser).
+
+
+## vercel link
+https://kinetic-gear-e-commerce.vercel.app/
